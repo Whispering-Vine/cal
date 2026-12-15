@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:Whispering Vine
+BEGIN:VEVENT
+UID:AoPh2n
+DTSTAMP:20261215T013816Z
+DTSTART:20261217T000000Z
+DTEND:20261217T030000Z
+DESCRIPTION:Explore how Paul Hobbs brings out the character of Sonoma’s vineyards\, from the windswept coast to the Russian River Valley.
+LOCATION:85 Foothill Rd Ste 1 Reno\, NV 89511
+SUMMARY:Wines by Paul Hobbs
+END:VEVENT
+END:VCALENDAR
