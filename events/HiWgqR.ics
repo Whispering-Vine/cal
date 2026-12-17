@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:Whispering Vine
+BEGIN:VEVENT
+UID:HiWgqR
+DTSTAMP:20261217T170703Z
+DTSTART:20261231T000000Z
+DTEND:20261231T030000Z
+DESCRIPTION:Find a favorite for your New Year’s toast in a sparkling flight that ranges from bright California Blanc de Blancs to classic Champagne and a delicate rosé.
+LOCATION:85 Foothill Rd Ste 1 Reno\, NV 89511
+SUMMARY:New Year’s Bubbles
+END:VEVENT
+END:VCALENDAR
