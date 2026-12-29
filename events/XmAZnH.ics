@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:Whispering Vine
+BEGIN:VEVENT
+UID:XmAZnH
+DTSTAMP:20261229T231603Z
+DTSTART:20270113T000000Z
+DTEND:20270113T040000Z
+DESCRIPTION:After five starts in the Indianapolis 500\, Randy Lewis traded the racetrack for the vineyards of Napa Valley. Explore the bold\, fruit-forward style of Lewis Cellars in a side-by-side tasting.
+LOCATION:4201 W Fourth St Reno\, NV 89523
+SUMMARY:Lewis Cellars Flights & Flatbread
+END:VEVENT
+END:VCALENDAR
